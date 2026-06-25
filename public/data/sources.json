@@ -1,0 +1,32 @@
+{
+  "floodZones": {
+    "name": "서울시 침수흔적도",
+    "provider": "서울 열린데이터광장 OA-15636",
+    "url": "https://data.seoul.go.kr/dataList/OA-15636/F/1/datasetView.do",
+    "yearsUsed": [
+      2023,
+      2024
+    ],
+    "featureCount": 399,
+    "license": "서울 열린데이터광장/공공누리 출처표시 계열"
+  },
+  "stormDrains": {
+    "name": "서울 빗물받이 청소 후보점",
+    "status": "derived-demo",
+    "featureCount": 950,
+    "basis": "서울시 전체 빗물받이 약 58만 개 및 자치구별 공개 설치 수, 공식 침수흔적도 주변 후보점 생성",
+    "replacement": "자치구/서울시 내부 빗물받이 좌표 CSV를 public/data/storm_drains.geojson 형식으로 교체하면 동일 로직 사용",
+    "reference": "https://www.si.re.kr/bbs/view.do?key=2024100039&pstSn=2506040003"
+  },
+  "weather": {
+    "name": "Open-Meteo Forecast API",
+    "url": "https://api.open-meteo.com/v1/forecast",
+    "defaultModel": "best_match",
+    "ecmwfOption": "OPEN_METEO_MODEL=ecmwf_ifs",
+    "variables": [
+      "precipitation",
+      "precipitation_probability"
+    ]
+  },
+  "riskIndexFormula": "0.42*기상위험 + 0.28*침수흔적근접 + 0.16*AI막힘추정 + 0.08*최근청소경과 + 0.06*불투수/도시노출도"
+}

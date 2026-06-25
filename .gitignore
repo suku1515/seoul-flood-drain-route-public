@@ -1,0 +1,8 @@
+node_modules
+.next
+.vercel
+.env*.local
+.env
+.DS_Store
+/data/raw/*.html
+/data/raw/*.zip
